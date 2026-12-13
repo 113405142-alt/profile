@@ -134,6 +134,21 @@
     .stats,.steps,.skills{grid-template-columns:repeat(2,1fr)}
     section{padding:64px 0}
   }
+
+  /* AI 共學與桌曆設計 */
+  .colearn{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .colearn .work .thumb{height:96px;flex-direction:column;gap:2px;font-size:13px}
+  .colearn .work .thumb b{font-size:26px;letter-spacing:.05em;font-weight:600}
+  .colearn .work:nth-child(3n+1) .thumb{background:var(--rose);color:var(--rose-ink)}
+  .colearn .work:nth-child(3n+2) .thumb{background:var(--sage);color:var(--sage-ink)}
+  .colearn .work:nth-child(3n) .thumb{background:var(--mist);color:var(--mist-ink)}
+  .cal-feature{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+  .cal-feature img{width:100%;height:auto;border-radius:12px;display:block}
+  .cal-feature h3{font-size:22px;margin-bottom:10px;letter-spacing:.06em}
+  .cal-feature p{color:var(--ink-soft);font-size:15px;margin-bottom:10px}
+  .cal-feature .btn{display:inline-block;margin-top:8px;padding:10px 22px;border-radius:999px;background:var(--rose-ink);color:#fff;text-decoration:none;font-size:15px}
+  .cal-feature .btn:hover{background:var(--ink);color:#fff}
+  @media (max-width:860px){.colearn{grid-template-columns:repeat(2,1fr)}.cal-feature{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -146,6 +161,8 @@
       <li><a href="#scent">香氛探索</a></li>
       <li><a href="#exp">經歷</a></li>
       <li><a href="#works">作品</a></li>
+      <li><a href="#colearn">AI共學</a></li>
+      <li><a href="#calendar">桌曆設計</a></li>
       <li><a href="#contact">聯絡</a></li>
     </ul>
   </div>
@@ -261,6 +278,64 @@
         <div class="thumb">SOCIAL POST</div>
         <div class="body"><h3>LINE WEBTOON 創意貼文</h3><p>化妝轉場企劃，16,000+ 讚</p><span class="go">查看貼文 →</span></div>
       </a>
+    </div>
+  </div>
+</section>
+
+<section id="colearn">
+  <div class="wrap">
+    <p class="eyebrow sans">AI Co-learning</p>
+    <h2>AI 共學</h2>
+    <p class="sans" style="color:var(--ink-soft);margin:-18px 0 28px">視覺傳達設計課程中，與 AI 一起拆解案例、整理理論、完成作品的八份學習筆記。</p>
+    <div class="works colearn sans">
+      <a class="work" href="work1.html">
+        <div class="thumb"><span>作業</span><b>01</b></div>
+        <div class="body"><h3>日本好 LOGO 研究室</h3><p>從紳士帽裡的水果，看品牌如何重新定義農業</p><span class="go">閱讀筆記 →</span></div>
+      </a>
+      <a class="work" href="work2.html">
+        <div class="thumb"><span>作業</span><b>02</b></div>
+        <div class="body"><h3>視覺風格的設計思考</h3><p>奇異鳥 IP 與手搖飲品牌的視覺與經營策略</p><span class="go">閱讀筆記 →</span></div>
+      </a>
+      <a class="work" href="work3.html">
+        <div class="thumb"><span>作業</span><b>03</b></div>
+        <div class="body"><h3>色彩搭配與字體探索</h3><p>胖西手寫體、Y2K 配色與 AI 意象字體設計</p><span class="go">閱讀筆記 →</span></div>
+      </a>
+      <a class="work" href="work4.html">
+        <div class="thumb"><span>作業</span><b>04</b></div>
+        <div class="body"><h3>台灣設計展觀展研究</h3><p>從「味蕾之境」看互動如何走向文化理解</p><span class="go">閱讀筆記 →</span></div>
+      </a>
+      <a class="work" href="work5.html">
+        <div class="thumb"><span>作業</span><b>05</b></div>
+        <div class="body"><h3>Canva 設計演練</h3><p>HAN JISUNG 領巾與 ALPHA TRAUMA 角色貼文</p><span class="go">閱讀筆記 →</span></div>
+      </a>
+      <a class="work" href="work6.html">
+        <div class="thumb"><span>作業</span><b>06</b></div>
+        <div class="body"><h3>看山的 90 種方法</h3><p>從景觀平權到使用後評估，練習有依據地評價設計</p><span class="go">閱讀筆記 →</span></div>
+      </a>
+      <a class="work" href="work7.html">
+        <div class="thumb"><span>作業</span><b>07</b></div>
+        <div class="body"><h3>Care+ 寵物回憶保存設計</h3><p>毛髮封存＋NFC，讓回憶成為可觸摸的陪伴</p><span class="go">閱讀筆記 →</span></div>
+      </a>
+      <a class="work" href="work8.html">
+        <div class="thumb"><span>作業</span><b>08</b></div>
+        <div class="body"><h3>網頁設計中的 UI/UX</h3><p>格式塔、色彩對比與 Nielsen 原則，用在個人網頁</p><span class="go">閱讀筆記 →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="calendar" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow sans">Calendar Design</p>
+    <h2>桌曆設計</h2>
+    <div class="cal-feature sans">
+      <a href="work9.html"><img src="images/w9/cal00.jpg" alt="2027 桌曆《乾隆的十二月》封面" loading="lazy"></a>
+      <div>
+        <h3>2027 桌曆《乾隆的十二月》</h3>
+        <p>向乾隆〈十二月禁籞圖〉致敬的律呂桌曆。每個月一個古代音律、一則清宮知識、一則《延禧攻略》彩蛋與一個中國傳統色。</p>
+        <p>A5 橫式・封面＋12 個月・Dela Gothic One × 思源宋體</p>
+        <a class="btn" href="work9.html">看完整 13 張 →</a>
+      </div>
     </div>
   </div>
 </section>

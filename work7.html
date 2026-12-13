@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Care+ 寵物回憶保存設計：「牠在」隨身記憶項鍊｜黃寶儀</title>
+<meta name="description" content="毛髮封存＋NFC，讓回憶成為可觸摸的陪伴">
+<style>
+:root{--bg:#F4F0EB;--ink:#4A4341;--ink-soft:#6F6866;--rose:#E6D5D1;--rose-ink:#7A5F5B;--sage:#DCE3D9;--sage-ink:#5E6B5C;--mist:#D9DEE8;--mist-ink:#56607A;--line:#D8CFC6;--radius:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif;background:var(--bg);color:var(--ink);line-height:1.9;font-size:17px}
+.sans{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+a{color:var(--rose-ink);text-underline-offset:3px;word-break:break-all}
+a:hover{color:var(--ink)}
+a:focus-visible{outline:2px solid var(--mist-ink);outline-offset:3px;border-radius:6px}
+nav{position:sticky;top:0;z-index:10;background:rgba(244,240,235,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .bar{max-width:880px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:14px 24px;font-size:15px}
+nav a{text-decoration:none;color:var(--ink-soft)} nav .logo{font-weight:700;letter-spacing:.15em;color:var(--rose-ink)}
+header.page{max-width:880px;margin:0 auto;padding:64px 24px 24px}
+.eyebrow{font-size:13px;letter-spacing:.3em;color:var(--sage-ink);margin-bottom:10px}
+header.page h1{font-size:34px;line-height:1.35;letter-spacing:.04em}
+header.page h1::after{content:"";display:block;width:44px;height:3px;background:var(--rose);margin-top:18px;border-radius:2px}
+header.page p.lead{margin-top:14px;color:var(--ink-soft)}
+article{max-width:880px;margin:0 auto;padding:12px 24px 40px}
+article h1{display:none}
+article h2{font-size:24px;margin:52px 0 16px;letter-spacing:.06em;padding-left:14px;border-left:4px solid var(--rose)}
+article h3{font-size:19px;margin:30px 0 10px;color:var(--rose-ink)}
+article h4{font-size:17px;margin:22px 0 8px}
+article p,article ul,article ol{margin:12px 0}
+article ul,article ol{padding-left:1.4em}
+article li{margin:4px 0}
+article blockquote{margin:18px 0;padding:14px 20px;background:var(--sage);border-radius:12px;color:var(--sage-ink)}
+article blockquote p{margin:0}
+article hr{border:none;border-top:1px dashed var(--line);margin:36px 0}
+article img{display:block;max-width:100%;height:auto;margin:20px auto;border-radius:12px;box-shadow:0 8px 24px rgba(74,67,65,.08)}
+article table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px;background:#fff;border-radius:12px;overflow:hidden}
+article th,article td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+article th{background:var(--rose);color:var(--rose-ink)}
+article pre{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;overflow-x:auto;font-size:14px;line-height:1.6}
+article code{font-family:ui-monospace,Menlo,monospace;font-size:.9em}
+.calgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:22px 0}
+.calgrid figure{margin:0} .calgrid img{margin:0}
+.calgrid figcaption{text-align:center;font-size:14px;color:var(--ink-soft);margin-top:6px}
+.pager{max-width:880px;margin:0 auto 70px;padding:0 24px;display:flex;justify-content:space-between;gap:16px;font-size:15px}
+.pager a{flex:1;display:block;padding:16px 20px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);text-decoration:none;color:var(--ink);transition:.2s}
+.pager a:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(74,67,65,.1)}
+.pager a small{display:block;color:var(--ink-soft);font-size:12px;letter-spacing:.15em}
+.pager .next{text-align:right}
+footer{text-align:center;padding:30px;font-size:13px;color:var(--ink-soft);border-top:1px solid var(--line)}
+@media(max-width:640px){header.page h1{font-size:26px}.calgrid{grid-template-columns:1fr}.pager{flex-direction:column}article table{font-size:13px}}
+</style>
+</head>
+<body>
+<nav class="sans"><div class="bar"><a class="logo" href="index.html">BAO-YI</a><span><a href="index.html#colearn">AI 共學</a>　<a href="work9.html">桌曆設計</a>　<a href="index.html">首頁</a></span></div></nav>
+<header class="page">
+  <p class="eyebrow sans">AI Co-learning｜作業 7</p>
+  <h1>Care+ 寵物回憶保存設計：「牠在」隨身記憶項鍊</h1>
+  <p class="lead sans">毛髮封存＋NFC，讓回憶成為可觸摸的陪伴</p>
+</header>
+<article>
+<h1 id="與-ai-共學care-寵物回憶保存設計">與 AI 共學｜Care+ 寵物回憶保存設計</h1>
+<p>「牠在」隨身記憶項鍊設計圖卡</p>
+<p><img loading="lazy" src="images/w7/01.jpg" /></p>
+<h2 id="競賽與參考作品">競賽與參考作品</h2>
+<ul>
+<li><strong>競賽方向：</strong> 2025 G-Design 奇想設計大賽，美化人生組 Care+ 寵物適性照護。依課堂提供的主題說明，聚焦不同身體或情緒狀態寵物的友善照護。</li>
+<li><strong>參考作品：</strong> <em>Bluff Book｜世代故事繪本</em>，美化人生組金賞。作品以 AI 語音生圖、實體繪本與著色互動，促進長輩與孩子的故事交流。</li>
+<li><strong>參考來源：</strong> <a href="https://event.gigabyte.com/GDesign/">G-Design 奇想設計大賽官網</a>。課堂提供的 Care+ 主題摘要與徵件資訊可再對照當年度正式簡章。</li>
+<li><strong>原始對話連結：</strong> <a href="https://chatgpt.com/s/cx_6af96f9e28cc8191b1743c720170c5b6">查看本次與 AI 的討論</a></li>
+</ul>
+<h2 id="為什麼想參加這個設計獎">為什麼想參加這個設計獎</h2>
+<p>我想參加奇想設計大賽，是因為我希望設計能回應生活中的真實需求，也能創造人與人、以及人與寵物之間的情感連結。Bluff Book 讓我看見，科技不只用來提高效率，也能成為傳遞故事與情感的媒介。我想把這份想法延伸到寵物照護與回憶保存，探索如何透過產品設計，讓珍貴的陪伴以更貼近日常的方式延續。</p>
+<h2 id="參考作品分析bluff-book">參考作品分析：Bluff Book</h2>
+<p>Bluff Book 將長輩的口述記憶轉化成插畫，再透過列印與著色，讓孩子參與故事。它的設計價值不只在 AI 生圖，而是把「說故事、看見故事、一起創作」串成完整的互動經驗。</p>
+<p>我最欣賞它的<strong>設計概念與情感表達</strong>：家庭記憶原本容易因世代差異而無人聆聽，作品透過直覺操作和實體媒介，讓長輩比較容易分享，也讓孩子能看見故事中的情境。這啟發我思考：科技能否同樣協助飼主保存與寵物共同生活的記憶，並把數位內容帶回日常生活？</p>
+<h2 id="我的設計方向">我的設計方向</h2>
+<h3 id="觀察起點">觀察起點</h3>
+<p>朋友的倉鼠罹患淋巴癌，預期只剩一至兩個月。朋友曾考慮收藏骨灰，後來更傾向好好安葬。這段經驗讓我開始思考：在珍惜剩餘相處時光之外，飼主還能如何保存與寵物共同生活的回憶？每個人對紀念和告別的選擇不同，設計應提供選擇，而不是預設唯一做法。</p>
+<h3 id="設計命題">設計命題</h3>
+<blockquote>
+<p>如何把寵物的聲音、影像與紀念元素，轉化成能融入日常生活的隨身物件，讓飼主在想念時能自然地重新連結共同回憶？</p>
+</blockquote>
+<h3 id="產品概念牠在隨身記憶項鍊">產品概念：「牠在」隨身記憶項鍊</h3>
+<p>一件可封存少量寵物毛髮、內含 NFC 感應功能的項鍊。手機輕碰吊墜後，開啟飼主自行整理的回憶頁，播放寵物聲音、瀏覽照片與影片，也能閱讀日常故事。</p>
+<ul>
+<li><strong>實體紀念：</strong> 可密封的小型毛髮收納空間。</li>
+<li><strong>數位回憶：</strong> NFC 連結照片、短片、聲音和文字，內容由飼主選擇、管理與更新。</li>
+<li><strong>被動陪伴：</strong> 不碰手機時，項鍊仍可透過溫潤材質、圓潤造型與適中重量提供觸覺上的陪伴；NFC 不需充電，科技藏於使用流程中。</li>
+<li><strong>保存考量：</strong> 回憶內容應可備份與匯出，並考慮連結失效或服務停止時的取回方式。</li>
+<li><strong>感官延伸：</strong> 氣味可以作為後續研究，不先宣稱能還原寵物本身氣味；若使用香氛或布料載體，應由飼主選擇並避免造成不適。</li>
+</ul>
+<h3 id="使用情境">使用情境</h3>
+<p>飼主日常佩戴項鍊，想念寵物時可握住吊墜，透過材質與重量感受陪伴；若想看、聽或重訪回憶，再以手機輕碰 NFC。這讓回憶不必每次都透過螢幕啟動，也不要求飼主頻繁記錄。</p>
+<h2 id="care-主題適配思考">Care+ 主題適配思考</h2>
+<p>目前概念主要支持<strong>飼主的紀念與情緒連結</strong>，與寵物本身的適性照護仍有距離。若要參加 Care+，需要進一步把設計連回寵物的生活品質，例如發展成「重病寵物陪伴與記憶支持系統」：以寵物當下的舒適照護為主，項鍊作為保存共同時光的延伸；照護內容應依寵物狀態與獸醫建議調整，也不取代專業照護。這是目前概念需要驗證與深化的部分。</p>
+<h2 id="視覺傳達設計策略">視覺傳達設計策略</h2>
+<h3 id="創意與受眾">創意與受眾</h3>
+<p>主要受眾是正在照護重病寵物，或希望保存已離世寵物回憶的飼主。設計以「讓回憶自然留在日常」為核心，避免把悲傷商品化，也不預設特定的紀念或安葬方式。</p>
+<h3 id="構圖與閱讀動線">構圖與閱讀動線</h3>
+<p>圖卡以由上而下的閱讀順序呈現：</p>
+<ol type="1">
+<li>設計名稱與情感主張。</li>
+<li>項鍊造型與毛髮匣、NFC 的關係。</li>
+<li>觸摸、碰觸、重訪三種體驗。</li>
+<li>設計命題與主題適配提醒。</li>
+</ol>
+<p>徵件展板可再擴充為「需求情境 → 洞察 → 使用流程 → 產品細節 → 材料與保存方式」，讓觀者先理解為何需要，再看懂如何使用。</p>
+<h3 id="色彩與情緒">色彩與情緒</h3>
+<p>以溫潤中性色為基調，搭配金屬暖色作細節，營造安靜、珍惜、可長期陪伴的感受。保留留白，降低資訊壓迫；透過一致的色彩和圓潤造型建立視覺記憶。</p>
+<h2 id="與-ai-討論的整理">與 AI 討論的整理</h2>
+<ol type="1">
+<li>我先選擇 <em>Bluff Book</em>，分析它如何以 AI 和實體繪本促進情感交流。</li>
+<li>對照今年 Care+ 寵物適性照護主題後，我提出有分離焦慮寵物的安撫陪伴方向，也分享朋友的倉鼠罹患淋巴癌、希望珍惜相處與保存回憶的經驗。</li>
+<li>經討論後，我更想聚焦在「保存回憶」，提出結合寵物毛髮與 NFC 的隨身科技項鍊。</li>
+<li>AI 協助整理出設計命題、產品功能、使用情境與視覺傳達策略，也提醒項鍊目前偏向飼主紀念需求，仍需思考如何更符合 Care+ 的寵物適性照護主軸。</li>
+</ol>
+<h2 id="心得草稿請依自己的實際經驗修改">心得草稿（請依自己的實際經驗修改）</h2>
+<h3 id="作品發想心得">作品發想心得</h3>
+<p>這次發想從朋友的倉鼠生病經驗開始，讓我注意到寵物照護不只有醫療與日常照顧，也包含飼主如何珍惜有限的相處時間，以及如何面對回憶和告別。我提出 NFC 記憶項鍊，希望把毛髮、聲音、照片與故事結合，讓回憶不只停留在手機裡，而能成為生活中可佩戴、可觸摸、也能再次開啟的陪伴。發想過程也讓我發現，情感概念必須回到明確的使用需求與競賽主題，才能發展成完整設計。</p>
+<h3 id="與-ai-討論心得">與 AI 討論心得</h3>
+<p>和 AI 討論讓我把較抽象的「保存感情」逐步整理成設計命題、使用流程和產品功能，也得到從視覺傳達角度安排資訊層級的建議。討論中最有幫助的是，AI 提醒我區分寵物照護與飼主紀念：目前的項鍊概念有情感價值，但仍要加強與 Care+ 適性照護的連結。AI 提供的是發想與整理協助，產品是否真正符合飼主需求、是否適合競賽主題，仍需要我進一步訪談、觀察與驗證。</p>
+<h2 id="後續準備">後續準備</h2>
+<ul>
+<li>訪談有重病或已離世寵物經驗的飼主，了解他們實際想保存的內容與使用情境。</li>
+<li>明確決定作品的主要使用者與時間點：照護期間、告別階段，或離世後。</li>
+<li>確認毛髮收納、吊墜重量、清潔、耐用性、NFC 連結與數位資料備份方式。</li>
+<li>製作項鍊比例模型與手機碰觸回憶頁原型，檢視操作是否直覺。</li>
+<li>依正式徵件簡章確認作品是否符合 Care+ 範圍，再整理展板、模型與說明文字。</li>
+</ul>
+<hr />
+<h2 id="共學心得">共學心得</h2>
+<p><img loading="lazy" src="images/w7/02.jpg" /></p>
+<h2 id="對話連結">對話連結</h2>
+<p><a href="https://chatgpt.com/s/cx_6af9714e82e4819197c829c6c33b694f">https://chatgpt.com/s/cx_6af9714e82e4819197c829c6c33b694f</a></p>
+<p><a href="https://app.notion.com/p/Podcast-41a9fef1423580e69703cf1d74dd6d13?pvs=21">Podcast學習</a></p>
+
+</article>
+<div class="pager sans"><a class="prev" href="work6.html"><small>← 上一篇</small>看山的 90 種方法</a><a class="next" href="work8.html"><small>下一篇 →</small>網頁設計中的 UI/UX</a></div>
+<footer class="sans">© 2026 黃寶儀 · 視覺傳達設計課程作業</footer>
+</body>
+</html>
