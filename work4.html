@@ -486,7 +486,7 @@ body.opened .opening{clip-path:circle(0% at 50% 50%);visibility:hidden}
     else setTimeout(function(){ b.classList.add('opened'); }, 1700);
   }
   // 捲動進場
-  var targets = document.querySelectorAll('header.page,article,article>h1,article>h2,article img,article table,article blockquote,.calgrid figure,.pager a');
+  var targets = document.querySelectorAll('header.page,article>h1,article>h2,article img,article table,article blockquote,.calgrid figure,.pager a');
   targets.forEach(function(el){
     el.classList.add('rv');
     var sib = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
@@ -496,8 +496,10 @@ body.opened .opening{clip-path:circle(0% at 50% 50%);visibility:hidden}
   if ('IntersectionObserver' in window && !reduce) {
     var io = new IntersectionObserver(function(es){
       es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, {threshold: 0.12, rootMargin: '0px 0px -40px 0px'});
+    }, {threshold: 0, rootMargin: '0px 0px -40px 0px'});
     targets.forEach(function(el){ io.observe(el); });
+    // 保險：若預覽環境裡捲動偵測沒有作用，1.5 秒後直接全部顯示
+    setTimeout(function(){ if (!document.querySelector('.rv.in')) targets.forEach(function(el){ el.classList.add('in'); }); }, 1500);
   } else { targets.forEach(function(el){ el.classList.add('in'); }); }
   // 數字跳動
   document.querySelectorAll('.kpis b').forEach(function(el){

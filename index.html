@@ -700,8 +700,10 @@ body.opened .opening{clip-path:circle(0% at 50% 50%);visibility:hidden}
   if ('IntersectionObserver' in window && !reduce) {
     var io = new IntersectionObserver(function(es){
       es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, {threshold: 0.12, rootMargin: '0px 0px -40px 0px'});
+    }, {threshold: 0, rootMargin: '0px 0px -40px 0px'});
     targets.forEach(function(el){ io.observe(el); });
+    // 保險：若預覽環境裡捲動偵測沒有作用，1.5 秒後直接全部顯示
+    setTimeout(function(){ if (!document.querySelector('.rv.in')) targets.forEach(function(el){ el.classList.add('in'); }); }, 1500);
   } else { targets.forEach(function(el){ el.classList.add('in'); }); }
   // 數字跳動
   document.querySelectorAll('.kpis b').forEach(function(el){
